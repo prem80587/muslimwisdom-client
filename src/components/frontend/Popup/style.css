@@ -1,0 +1,271 @@
+#VideoPlayer,
+#VideoPopup {
+  margin: auto;
+  padding: 0 30px;
+  /* width: fit-content; */
+}
+
+#VideoPlayer .MuiPaper-root,
+#VideoPopup .MuiPaper-root {
+  background-color: transparent;
+}
+
+.closeVideo {
+  top: 25px !important;
+  right: 5px !important;
+  width: 35px !important;
+  height: 35px !important;
+  position: absolute !important;
+  background-color: white !important;
+}
+
+.controlls {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  position: absolute;
+  z-index: 2 !important;
+  background: linear-gradient(to top, #0000008d, #000000c7 50% 80%, transparent);
+}
+
+.controlls button {
+  padding: 2px;
+  opacity: 0.7;
+  border: none;
+  outline: none;
+  border-radius: 30px;
+  color: white !important;
+  transition: opacity 150ms;
+  background-color: transparent !important;
+}
+
+.controlls button svg {
+  width: 25px;
+  height: 25px;
+}
+
+.volume-wrap {
+  padding: 0 4px;
+  border-radius: 20px;
+}
+
+.controlls button:hover {
+  opacity: 1;
+}
+
+.volume-wrap>div {
+  width: 0;
+  margin-left: 5px;
+  visibility: hidden;
+  display: inline-block;
+}
+
+.volume-wrap:hover>div {
+  width: 80px;
+  visibility: visible;
+  transition: all 0.4s;
+  -webkit-transition: all 0.4s;
+  -moz-transition: all 0.4s;
+  -ms-transition: all 0.4s;
+  -o-transition: all 0.4s;
+}
+
+#VideoPlayer .MuiSlider-thumb:hover,
+#VideoPlayer .MuiSlider-thumb:active,
+#VideoPopup .MuiSlider-thumb:hover,
+#VideoPopup .MuiSlider-thumb:active {
+  box-shadow: none !important;
+}
+
+#VideoPlayer .MuiSlider-root,
+#VideoPopup .MuiSlider-root {
+  color: red !important;
+  padding: 4px 0 !important;
+}
+
+#VideoPlayer .MuiSlider-rail,
+#VideoPopup .MuiSlider-rail {
+  color: white !important;
+}
+
+.MuiSlider-thumb::after {
+  display: none;
+}
+
+.speed-wrap {
+  color: white;
+  position: relative;
+}
+
+.playback-speeds {
+  bottom: 100%;
+  display: none;
+  position: absolute;
+  transition: all 150ms;
+  flex-direction: column;
+  -webkit-transition: all 150ms;
+  -moz-transition: all 150ms;
+  -ms-transition: all 150ms;
+  -o-transition: all 150ms;
+}
+
+.playback-speeds span {
+  color: black;
+  padding: 0 5px;
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 3px;
+  text-align: center;
+  margin-bottom: 4px;
+  background-color: white;
+  -webkit-border-radius: 3px;
+  -moz-border-radius: 3px;
+  -ms-border-radius: 3px;
+  -o-border-radius: 3px;
+}
+
+.speed-wrap:hover .playback-speeds {
+  display: flex;
+}
+
+#VideoPopup .MuiSlider-thumb {
+  height: 0 !important;
+  width: 0 !important;
+}
+
+#VideoPlayer .MuiSlider-rail,
+#VideoPlayer .MuiSlider-track,
+#VideoPopup .MuiSlider-rail,
+#VideoPopup .MuiSlider-track {
+  height: 5px !important;
+  border-radius: 0 !important;
+}
+
+#VideoPlayer .MuiSlider-thumb:before,
+#VideoPopup .MuiSlider-thumb:before {
+  opacity: 0 !important;
+  transition: all 300ms;
+  width: 12px !important;
+  height: 12px !important;
+  background-color: inherit;
+  border-radius: 50% !important;
+  -webkit-border-radius: 50% !important;
+  -moz-border-radius: 50% !important;
+  -ms-border-radius: 50% !important;
+  -o-border-radius: 50% !important;
+}
+
+#VideoPlayer .MuiSlider-root:hover .MuiSlider-thumb:before,
+#VideoPopup .MuiSlider-root:hover .MuiSlider-thumb:before {
+  opacity: 1 !important;
+}
+
+.active-speed {
+  border: 2px solid #ffd700;
+  color: #ffd700 !important;
+  background-color: #1b1b1b !important;
+}
+
+/* #VideoPlayer .MuiBackdrop-root, */
+#VideoPopup .MuiBackdrop-root {
+  background-color: black !important;
+}
+
+/* Overlay */
+
+.player-overlay-container {
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 50%;
+  z-index: 1;
+  padding: 20px;
+  color: white;
+  position: absolute;
+  pointer-events: none !important;
+  background: linear-gradient(to right, black, transparent);
+}
+
+.player-overlay-container button,
+.player-overlay-container p,
+.player-overlay-container a {
+  width: fit-content;
+  pointer-events: all;
+  margin-bottom: 10px;
+}
+
+#PlayerOverlay .btn-thm-1 span {
+  font-weight: 400;
+  color: white !important;
+}
+
+#PlayerOverlay .btn-thm-1 span:has(svg) {
+  border: 2px solid white;
+  background-color: transparent;
+}
+
+.back-btn span {
+  font-size: 18px;
+}
+
+.back-btn svg {
+  width: 18px;
+  height: 18px;
+  color: white !important;
+}
+
+#PlayerOverlay h4 {
+  margin: 0;
+  color: white;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+#PlayerOverlay h5 {
+  margin: 0;
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Modals */
+
+.video-modal .modal-content {
+  border-radius: 0 !important;
+}
+
+.player-skell {
+  height: 100%;
+  display: grid;
+  aspect-ratio: 16/9;
+  place-items: center;
+  background-color: #282828;
+}
+
+/* ----- */
+
+:has(#PlayerOverlay) .MuiButton-root .MuiButton-startIcon {
+  padding: 2px;
+  border-radius: 30px;
+  border: 2px solid white;
+}
+
+ul.MuiList-root {
+  padding: 8px;
+}
+
+:has(#PlayerOverlay) .MuiButton-root .MuiButton-startIcon svg {
+  width: 25px;
+  height: 25px;
+  color: white !important;
+}
+
+:has(#PlayerOverlay) .MuiButton-root span.btn-lbl {
+  color: white;
+  max-width: 160px;
+  overflow: hidden;
+  white-space: nowrap;
+  transition: all 200ms;
+  text-overflow: ellipsis;
+  text-transform: capitalize;
+}

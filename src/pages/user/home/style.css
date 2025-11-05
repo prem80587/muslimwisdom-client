@@ -1,0 +1,15 @@
+@import '../../../assets/css/constants.css';
+
+.navbar-brand {
+  color: var(--secondary-clr2);
+}
+
+.cus-nav-link {
+  color: var(--primary-clr);
+}
+
+.back-overlay {
+  background-image: url(http://localhost:3000/static/media/aerial-view-business-team.5db01defbe34026f76cb.jpg);
+  background-size: cover;
+  background-position: left;
+}
